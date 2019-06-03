@@ -1,4 +1,4 @@
-Welcome to the Pacman wiki!
+# Welcome to the Pacman wiki!
 
 Authors: Alex vaisman , Shay naor.
 
